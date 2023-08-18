@@ -1,0 +1,1 @@
+https://timeweb.cloud/tutorials/ci-cd/pajplajn-ci-cd-chto-ehto-takoe 
